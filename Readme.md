@@ -39,6 +39,7 @@ If I forgot to list the video of your favorite creator please feel free to creat
 - [ZipBoard UX Testing Guide](https://zipboard.co/blog/ui-ux/usability-testing/)
 - [R for Data Science -2nd ed](https://r4ds.hadley.nz/)
 - [HyperMedia Systems](https://hypermedia.systems/book/contents/)
+- [Common JSON Parse Errors and How to Fix Them (BestJSON)](https://bestjson.com/learn/fix-json-parse-errors) — A short guide to quotes, commas, arrays, escaped JSON, and reviewing repairs.
 
 # HTML & CSS
 
